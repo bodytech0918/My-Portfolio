@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Michael Mooore — Data Science & Auto Body Technician</title>
+  <style>
+    :root{
+      --bg:#f7f9fb;
+      --card:#ffffff;
+      --accent:#2b6cb0;
+      --accent-2:#b23b3b;
+      --muted:#6b7280;
+      --radius:10px;
+      --max-width:1100px;
+      --container-padding:20px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#111827;
+      line-height:1.5;
+    }
+    .wrap{
+      max-width:var(--max-width);
+      margin:28px auto;
+      padding:var(--container-padding);
+    }
+    header{
+      background:linear-gradient(90deg, rgba(43,108,176,0.06), rgba(178,59,59,0.03));
+      padding:18px;
+      border-radius:var(--radius);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:20px;
+    }
+    .site-title{
+      margin:0;
+      font-size:1.25rem;
+      font-weight:800;
+      color:var(--accent);
+      letter-spacing:0.2px;
+    }
+    .contact{
+      font-size:0.95rem;
+      color:var(--muted);
+      margin-top:4px;
+    }
+    nav ul{
+      list-style:none;
+      margin:0;
+      padding:0;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--muted);
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:600;
+    }
+    nav a:hover{ background:rgba(43,108,176,0.06); color:var(--accent) }
+    .hero{
+      background:var(--card);
+      padding:28px;
+      border-radius:var(--radius);
+      box-shadow:0 4px 14px rgba(16,24,40,0.04);
+      display:flex;
+      gap:24px;
+      align-items:center;
+      margin-bottom:20px;
+      justify-content:space-between;
+    }
+    .hero h2{
+      margin:0 0 8px 0;
+      font-size:1.6rem;
+    }
+    .hero p{ margin:0; color:var(--muted) }
+    main{ display:grid; gap:18px; grid-template-columns: 1fr 360px; }
+    .card{
+      background:var(--card);
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 2px 8px rgba(16,24,40,0.04);
+    }
+    .section-title{ margin:0 0 12px 0; font-size:1.1rem; color:var(--accent) }
+    .section-title-2{ margin:0 0 12px 0; font-size:1.1rem; color:var(--accent-2) }
+    .job{
+      margin-bottom:12px;
+    }
+    .job .meta{ color:var(--muted); font-weight:700; margin-bottom:6px; }
+    .job ul{ margin:6px 0 0 18px; color:#111827 }
+    .skills-list, .cert-list{
+      margin:0;
+      padding-left:18px;
+      color:#111827;
+    }
+    .skills .skill{
+      margin-bottom:12px;
+    }
+    .skill .label{
+      display:flex;
+      justify-content:space-between;
+      font-weight:600;
+      margin-bottom:6px;
+      color:#111827;
+    }
+    .bar{
+      background:rgba(16,24,40,0.06);
+      height:12px;
+      border-radius:999px;
+      overflow:hidden;
+    }
+    .bar > span{
+      display:block;
+      height:100%;
+      background:linear-gradient(90deg,var(--accent), #3b82f6);
+      border-radius:999px;
+    }
+    .bar-2 > span{
+      background:linear-gradient(90deg,var(--accent-2), #fb7185);
+    }
+    footer{
+      margin-top:24px;
+      text-align:center;
+      color:var(--muted);
+      font-size:0.9rem;
+      grid-column:1 / -1;
+    }
+    .print-resume{
+      display:inline-block;
+      margin-top:10px;
+      padding:8px 12px;
+      background:var(--accent);
+      color:white;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+    }
+    /* Responsive */
+    @media (max-width:980px){
+      main{ grid-template-columns: 1fr; }
+      .hero{ flex-direction:column; align-items:flex-start }
+      header{ flex-direction:column; align-items:flex-start; gap:12px }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+    <header>
+      <div>
+        <h1 class="site-title">Michael Mooore</h1>
+        <div class="contact">
+          <div>443-924-0693 • <a href="mailto:bodytech0918@gmail.com">bodytech0918@gmail.com</a></div>
+          <div style="font-size:0.85rem;color:var(--muted)">Auto Body Technician • Data Science Enthusiast</div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#data-skills">Data Science Skills</a></li>
+          <li><a href="#auto-skills">Auto Body Skills</a></li>
+          <li><a href="#work">Work History</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Left column: main content -->
+      <div>
+        <section id="home" class="card hero" aria-labelledby="welcome-heading">
+          <div>
+            <h2 id="welcome-heading">Welcome — Michael Mooore</h2>
+            <p>Detail-oriented Auto Body Technician with strong hands-on experience in collision repair, welding, frame alignment, suspension and brake systems, plus an interest in data-driven problem solving and analytics.</p>
+            <a class="print-resume" href="#" onclick="window.print();return false;">Print / Save as PDF</a>
+          </div>
+        </section>
+
+        <section id="about" class="card" aria-labelledby="about-heading">
+          <h3 id="about-heading" class="section-title">About</h3>
+          <p>
+            Skilled technician with years of experience performing collision repair, structural and cosmetic restorations, mechanical diagnostics, and accurate damage estimating.
+            I follow OEM procedures, prioritize safety, and strive for high-quality, consistent results. I also have familiarity with data tools and practices for extracting insights and improving workflows.
+          </p>
+        </section>
+
+        <section id="data-skills" class="card skills" aria-labelledby="data-skills-heading">
+          <h3 id="data-skills-heading" class="section-title">Data Science Skills</h3>
+
+          <div class="skill">
+            <div class="label"><span>Python</span><span>95%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span style="width:95%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Pandas / NumPy</span><span>92%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span style="width:92%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>SQL</span><span>88%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span style="width:88%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Machine Learning (scikit-learn)</span><span>90%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="width:90%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Deep Learning (TensorFlow / PyTorch)</span><span>75%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span style="width:75%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Data Visualization (Matplotlib / Seaborn / Plotly)</span><span>89%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="89"><span style="width:89%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Natural Language Processing</span><span>70%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span style="width:70%"></span></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>Statistics & Experimental Design</span><span>93%</span></div>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="93"><span style="width:93%"></span></div>
+          </div>
+
+          <p style="margin-top:12px;color:var(--muted);font-size:0.95rem;">
+            Note: Data skills are included to showcase cross-disciplinary strengths — useful for shops using analytics, inventory optimization, or diagnostics.
+          </p>
+        </section>
+
+        <section id="work" class="card" aria-labelledby="work-heading">
+          <h3 id="work-heading" class="section-title-2">Work History</h3>
+
+          <div class="job">
+            <div class="meta">Joe Hudson Collision Center — Upper Marlboro, MD <span style="font-weight:600">Auto Body Tech</span></div>
+            <div class="meta" style="font-weight:500;color:var(--muted)">2022–2024, 2025 to Present</div>
+            <ul>
+              <li>Collision and dent repair, mechanical diagnostics and minor engine work.</li>
+              <li>Suspension and brake system repairs.</li>
+              <li>Frame straightening and welding, panel replacement and alignment.</li>
+              <li>Estimating damage and writing repair reports.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="meta">Caliber Collision Center — Owings, MD <span style="font-weight:600">Auto Body Tech</span></div>
+            <div class="meta" style="font-weight:500;color:var(--muted)">2023–2024</div>
+            <ul>
+              <li>Applied OEM repair procedures with an emphasis on safety and attention to detail.</li>
+              <li>Collision and dent repair, mechanical diagnostics and minor engine work.</li>
+              <li>Suspension and brake system repairs, frame straightening and welding.</li>
+              <li>Estimating damage and preparing reports.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="meta">Marlboro Auto Body — Upper Marlboro, MD <span style="font-weight:600">Auto Body Tech</span></div>
+            <div class="meta" style="font-weight:500;color:var(--muted)">2016–2023</div>
+            <ul>
+              <li>Performed OEM-aligned repairs and detailed cosmetic restorations.</li>
+              <li>Collision repair, welding, part replacement and alignment.</li>
+              <li>Mechanical diagnostics, suspension and brake repairs.</li>
+              <li>Accurate damage estimating and reporting.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="education" class="card" aria-labelledby="education-heading">
+          <h3 id="education-heading" class="section-title-2">Education</h3>
+          <p style="margin:0;">High School Diploma — 2015</p>
+        </section>
+      </div>
+
+      <!-- Right column: condensed resume, auto body skills & certifications -->
+      <aside>
+        <section class="card" aria-labelledby="auto-skills-heading">
+          <h3 id="auto-skills-heading" class="section-title-2">Auto Body Skills</h3>
+          <ul class="skills-list">
+            <li>Collision and dent repair; cosmetic restorations</li>
+            <li>Frame straightening and welding; panel replacement & alignment</li>
+            <li>Suspension and brake system repairs</li>
+            <li>Mechanical diagnostics and minor engine work</li>
+            <li>Estimating damage and preparing reports</li>
+            <li>MIG welding, MIG brazing, aluminum welding, rivet bonding, resistance welding</li>
+            <li>Use of measuring systems, frame machines, diagnostic scanners</li>
+            <li>Strong OEM procedure knowledge and safety-conscious work</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="certifications-heading">
+          <h3 id="certifications-heading" class="section-title-2">Certifications</h3>
+          <ul class="cert-list">
+            <li>Certification #1489911999999 — Motor Vehicle Air Conditioning refrigerant recovery & recycling</li>
+            <li>Certifications in structural steel and welding</li>
+            <li>Perform GMA welding on steel; steel part sectioning</li>
+            <li>Platinum status on I-CAR</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="contact-heading">
+          <h3 id="contact-heading" class="section-title">Contact</h3>
+          <p style="margin:0;color:var(--muted)">
+            Phone: <a href="tel:+14439240693">443-924-0693</a><br/>
+            Email: <a href="mailto:bodytech0918@gmail.com">bodytech0918@gmail.com</a><br/>
+            GitHub: <a href="https://github.com/bodytech0918" target="_blank" rel="noopener">bodytech0918</a>
+          </p>
+        </section>
+      </aside>
+
+      <footer>
+        <div>Combined résumé and skills page — edit any section to update phrasing, dates, or skill levels.</div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
